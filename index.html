@@ -12,18 +12,23 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Trivanta">
 <meta property="og:title" content="Trivanta – Software, techniek en schoonmaak in regio Antwerpen"><meta property="og:description" content="Trivanta bundelt softwareontwikkeling (Soft), depannage en onderhoud (Construct) en professionele schoonmaak (Cleaning) onder één dak, in regio Antwerpen.">
 <meta property="og:image" content="img/og-image.png"><meta property="og:locale" content="nl_BE">
-<link rel="stylesheet" href="style.css?v=3">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero_antwerp_golden_m.jpg" media="(max-width:700px)">
+<link rel="preload" as="image" href="img/hero_antwerp_golden.jpg" media="(min-width:701px)">
+<link rel="stylesheet" href="style.css?v=4">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Trivanta","description":"Softwareontwikkeling, technisch onderhoud en professionele schoonmaak onder één dak, in regio Antwerpen.","telephone":"+32498734113","email":"info@trivanta.be","address":{"@type":"PostalAddress","addressLocality":"Antwerpen","postalCode":"2660","addressCountry":"BE"},"areaServed":"Antwerpen","department":[{"@type":"Organization","name":"Trivanta Soft"},{"@type":"Organization","name":"Trivanta Construct"},{"@type":"Organization","name":"Trivanta Cleaning"}]}</script>
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <header class="site"><div class="wrap">
 <a class="brand" href="./" aria-label="Trivanta, naar de homepagina"><svg class="cube" viewBox="-4 -4 108 108" aria-hidden="true"><path d="M50 1.8 89.8 24.8 50 47.8 10.2 24.8z" fill="#d4b98f"/><path d="M8.3 28.1 48.1 51.1v46L8.3 74.1z" fill="#a68a64"/><path d="M51.9 51.1 91.7 28.1v46L51.9 97.1z" fill="#7a6446"/></svg><span class="wm">TRIVANTA</span></a>
-<button class="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<button class="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg></button>
 <nav class="menu" id="menu"><a href="./" aria-current=page>Home</a><a href="soft/">Soft</a><a href="construct/">Construct</a><a href="cleaning/">Cleaning</a><a href="over-ons/">Over ons</a><a href="partners/">Partners</a><a href="contact/">Contact</a><a class="btn" href="contact/">Offerte aanvragen</a></nav>
 </div></header>
 <main id="inhoud">
-<section class="hero" style="--bg:url(img/hero_antwerp_golden.jpg)"><div class="inner">
+<section class="hero" style="--bg:url(img/hero_antwerp_golden.jpg);--bgm:url(img/hero_antwerp_golden_m.jpg)"><div class="inner">
 <p class="kicker">IT · Techniek · Schoonmaak</p>
 <h1>Drie vakgebieden.<br><em>Eén aanspreekpunt.</em></h1>
 <div class="rule"></div>
@@ -38,13 +43,13 @@
 
 <section class="section " id="diensten"><div class="feature">
 <div class="ftext"><p class="kicker">Digitale oplossingen</p><h2>Trivanta Soft</h2><p>Uw bedrijfsprocessen verdienen software die niet zo hard werkt als u. Trivanta Soft bouwt betrouwbare, veilige toepassingen: van het automatiseren van interne taken tot webshops en apps.</p><ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Maatwerk bedrijfssoftware (planning, CRM, beheer)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Websites, webapplicaties en webshops</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Mobiele apps voor iOS en Android</span></li></ul><a class="btn btn-outline" href="soft/">Meer over IT &amp; software</a></div>
-<div><div class="pic"><img src="img/soft_team_monitors.jpg" alt="Ontwikkelaars aan het werk achter hun schermen" width="1200" height="900" loading="lazy"></div></div></div></section>
+<div><div class="pic"><div class="ph"><img src="img/soft_team_monitors.jpg" alt="Ontwikkelaars aan het werk achter hun schermen" width="1200" height="900" loading="lazy" decoding="async"></div></div></div></div></section>
 <section class="section white"><div class="feature rev">
 <div class="ftext"><p class="kicker">Techniek &amp; onderhoud</p><h2>Trivanta Construct</h2><p>Een lek, een defect of een pand dat onderhoud nodig heeft? Trivanta Construct komt snel ter plaatse en lost het vakkundig op. Voor particulieren, syndici en vastgoedbeheerders.</p><ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Depannage en dringende herstellingen</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Onderhoud van gebouwen en appartementen</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Kleine renovaties en afwerking</span></li></ul><a class="btn btn-outline" href="construct/">Meer over techniek &amp; onderhoud</a></div>
-<div><div class="pic"><img src="img/cons_ladder_reno.jpg" alt="Vakman op een ladder tijdens renovatiewerken" width="1200" height="900" loading="lazy"></div></div></div></section>
+<div><div class="pic"><div class="ph"><img src="img/cons_ladder_reno.jpg" alt="Vakman op een ladder tijdens renovatiewerken" width="1200" height="900" loading="lazy" decoding="async"></div></div></div></div></section>
 <section class="section "><div class="feature">
 <div class="ftext"><p class="kicker">Schoonmaak &amp; oplevering</p><h2>Trivanta Cleaning</h2><p>Een propere omgeving geeft rust. Trivanta Cleaning maakt uw pand instapklaar na werken en houdt kantoren en bedrijfspanden verzorgd.</p><ul class="checks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Opkuis na renovatie en nieuwbouw</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Schoonmaak van kantoren en bedrijfspanden</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>Diepte- en vloerreiniging</span></li></ul><a class="btn btn-outline" href="cleaning/">Meer over schoonmaak</a></div>
-<div><div class="pic"><img src="img/clean_vacuum_office.jpg" alt="Schoonmaker stofzuigt de vloer van een kantoor" width="1200" height="900" loading="lazy"></div></div></div></section>
+<div><div class="pic"><div class="ph"><img src="img/clean_vacuum_office.jpg" alt="Schoonmaker stofzuigt de vloer van een kantoor" width="1200" height="900" loading="lazy" decoding="async"></div></div></div></div></section>
 
 <section class="section white"><div class="wrap">
 <div class="center"><p class="kicker">Waarom Trivanta</p><h2>Geen wirwar van leveranciers</h2><p class="lead">U belt één nummer. Wij zorgen dat de juiste mensen langskomen en dat het werk op elkaar aansluit.</p></div>
@@ -77,6 +82,19 @@
 </div>
 <div class="bottom"><span>© 2026 Trivanta · Hoboken, 2660 Antwerpen</span><span><a href="privacy/">Privacybeleid</a></span></div>
 </div></footer>
-<script>{const b=document.querySelector('.burger'),m=document.getElementById('menu');b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen')});const a=document.getElementById('ceo-age');if(a){const d=new Date(),g=d.getFullYear()-2000-((d.getMonth()<1||(d.getMonth()===1&&d.getDate()<18))?1:0);a.textContent=g}}</script>
+<script>{
+const b=document.querySelector('.burger'),m=document.getElementById('menu'),h=document.querySelector('header.site');
+b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen')});
+const sc=()=>h.classList.toggle('scrolled',scrollY>8);sc();addEventListener('scroll',sc,{passive:true});
+const a=document.getElementById('ceo-age');if(a){const d=new Date(),g=d.getFullYear()-2000-((d.getMonth()<1||(d.getMonth()===1&&d.getDate()<18))?1:0);a.textContent=g}
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+const els=document.querySelectorAll('main .ftext,main .pic,.scard,.vcard,.step,.pcard,.pills,.tl>div,.ceo>div,.mission,.infocard,.formcard,.section .center,.section.center>.wrap>*,.cta .wrap,.legaltext>*');
+const done=el=>{el.classList.remove('rv','in');el.style.removeProperty('--d')};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in');io.unobserve(el);setTimeout(()=>done(el),1000+(parseInt(el.style.getPropertyValue('--d'))||0))}}),{rootMargin:'0px 0px -8% 0px'});
+const ds=[...els].map(el=>{const sib=[...el.parentElement.children].filter(x=>x.className===el.className);return Math.min(sib.indexOf(el),3)*110});
+els.forEach((el,k)=>{if(ds[k])el.style.setProperty('--d',ds[k]+'ms');el.classList.add('rv')});
+document.body.offsetHeight;els.forEach(el=>io.observe(el));
+}
+}</script>
 </body>
 </html>

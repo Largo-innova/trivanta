@@ -12,21 +12,26 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Trivanta">
 <meta property="og:title" content="Over ons – Trivanta"><meta property="og:description" content="Leer Trivanta kennen: één team voor software, technisch onderhoud en schoonmaak, vanuit Hoboken (Antwerpen).">
 <meta property="og:image" content="img/og-image.png"><meta property="og:locale" content="nl_BE">
-<link rel="stylesheet" href="../style.css?v=3">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preload" href="../fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="../img/antwerp_mas_night_m.jpg" media="(max-width:700px)">
+<link rel="preload" as="image" href="../img/antwerp_mas_night.jpg" media="(min-width:701px)">
+<link rel="stylesheet" href="../style.css?v=4">
 
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 <header class="site"><div class="wrap">
 <a class="brand" href="../" aria-label="Trivanta, naar de homepagina"><svg class="cube" viewBox="-4 -4 108 108" aria-hidden="true"><path d="M50 1.8 89.8 24.8 50 47.8 10.2 24.8z" fill="#d4b98f"/><path d="M8.3 28.1 48.1 51.1v46L8.3 74.1z" fill="#a68a64"/><path d="M51.9 51.1 91.7 28.1v46L51.9 97.1z" fill="#7a6446"/></svg><span class="wm">TRIVANTA</span></a>
-<button class="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<button class="burger" aria-label="Menu openen" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg></button>
 <nav class="menu" id="menu"><a href="../">Home</a><a href="../soft/">Soft</a><a href="../construct/">Construct</a><a href="../cleaning/">Cleaning</a><a href="../over-ons/" aria-current=page>Over ons</a><a href="../partners/">Partners</a><a href="../contact/">Contact</a><a class="btn" href="../contact/">Offerte aanvragen</a></nav>
 </div></header>
 <main id="inhoud">
-<section class="phero short center has-img" style="--bg:url(../img/antwerp_mas_night.jpg)"><div class="wrap"><div class="crumb"><a href="../">Home</a> / Over ons</div><h1>Over Trivanta</h1><p>Ontdek de visie, de mensen en het vakmanschap achter Trivanta.</p></div></section>
+<section class="phero short center has-img" style="--bg:url(../img/antwerp_mas_night.jpg);--bgm:url(../img/antwerp_mas_night_m.jpg)"><div class="wrap"><div class="crumb"><a href="../">Home</a> / Over ons</div><h1>Over Trivanta</h1><p>Ontdek de visie, de mensen en het vakmanschap achter Trivanta.</p></div></section>
 <section class="section white"><div class="feature">
 <div class="ftext"><p class="kicker">Ons verhaal</p><h2>Eén partner voor de digitale én de fysieke kant</h2><p>Trivanta is ontstaan vanuit een eenvoudige vaststelling: goede software bouwen en een gebouw goed onderhouden vragen dezelfde aanpak. Een stevige basis, een duidelijk plan en aandacht voor elk detail.</p><p>Vanuit Hoboken brachten we vakmensen samen voor IT, techniek en schoonmaak. Onder de naam Trivanta, voorheen Consultyx, werken ze vandaag als één team.</p><p>Ons logo is een blok uit drie vlakken: Soft, Construct en Cleaning. Drie afdelingen die samen één stevig geheel vormen.</p></div>
-<div><div class="pic"><img src="../img/handshake.jpg" alt="Handdruk na een gesprek aan de vergadertafel" width="1200" height="900" loading="lazy"><div class="badge br">Voorheen Consultyx</div></div></div></div></section>
+<div><div class="pic"><div class="ph"><img src="../img/handshake.jpg" alt="Handdruk na een gesprek aan de vergadertafel" width="1200" height="900" loading="lazy" decoding="async"></div><div class="badge br">Voorheen Consultyx</div></div></div></div></section>
 <section class="section"><div class="wrap">
 <div class="center"><p class="kicker">Onze pijlers</p><h2>Waar wij voor staan</h2><p class="lead">Vier kernwaarden sturen onze beslissingen en de kwaliteit van ons werk.</p></div>
 <div class="grid four" style="margin-top:48px">
@@ -64,6 +69,19 @@
 </div>
 <div class="bottom"><span>© 2026 Trivanta · Hoboken, 2660 Antwerpen</span><span><a href="../privacy/">Privacybeleid</a></span></div>
 </div></footer>
-<script>{const b=document.querySelector('.burger'),m=document.getElementById('menu');b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen')});const a=document.getElementById('ceo-age');if(a){const d=new Date(),g=d.getFullYear()-2000-((d.getMonth()<1||(d.getMonth()===1&&d.getDate()<18))?1:0);a.textContent=g}}</script>
+<script>{
+const b=document.querySelector('.burger'),m=document.getElementById('menu'),h=document.querySelector('header.site');
+b.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen')});
+const sc=()=>h.classList.toggle('scrolled',scrollY>8);sc();addEventListener('scroll',sc,{passive:true});
+const a=document.getElementById('ceo-age');if(a){const d=new Date(),g=d.getFullYear()-2000-((d.getMonth()<1||(d.getMonth()===1&&d.getDate()<18))?1:0);a.textContent=g}
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+const els=document.querySelectorAll('main .ftext,main .pic,.scard,.vcard,.step,.pcard,.pills,.tl>div,.ceo>div,.mission,.infocard,.formcard,.section .center,.section.center>.wrap>*,.cta .wrap,.legaltext>*');
+const done=el=>{el.classList.remove('rv','in');el.style.removeProperty('--d')};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in');io.unobserve(el);setTimeout(()=>done(el),1000+(parseInt(el.style.getPropertyValue('--d'))||0))}}),{rootMargin:'0px 0px -8% 0px'});
+const ds=[...els].map(el=>{const sib=[...el.parentElement.children].filter(x=>x.className===el.className);return Math.min(sib.indexOf(el),3)*110});
+els.forEach((el,k)=>{if(ds[k])el.style.setProperty('--d',ds[k]+'ms');el.classList.add('rv')});
+document.body.offsetHeight;els.forEach(el=>io.observe(el));
+}
+}</script>
 </body>
 </html>
