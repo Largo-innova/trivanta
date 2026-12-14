@@ -257,3 +257,4 @@ form .btn{width:100%}
 @view-transition{navigation:auto}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.35s;animation-timing-function:ease}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.hero::before,.phero.has-img::before,.hero .inner>*,.phero .wrap>*{animation:none}@view-transition{navigation:none}}
+.hero p.hero-note{margin:26px auto 0;font-size:13.5px;letter-spacing:.02em;color:rgba(255,255,255,.78);max-width:none}
