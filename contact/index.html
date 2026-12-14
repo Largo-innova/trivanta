@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact – Trivanta</title>
+<title>Contact – Trivanta</title><link rel="canonical" href="https://trivanta.be/contact/">
 <meta name="claude:search" content="Website van Trivanta, een bedrijf uit Antwerpen met drie afdelingen: software (Soft), technisch onderhoud en depannage (Construct) en schoonmaak (Cleaning). Bezoekers lezen over de diensten, de werkwijze en het team, en nemen contact op via een formulier. Antraciet en goud, met klassieke serif-titels.">
 <meta name="description" content="Neem contact op met Trivanta voor software, depannage en onderhoud, of schoonmaak in regio Antwerpen.">
 <meta name="theme-color" content="#1a1a1b">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Trivanta">
 <meta property="og:title" content="Contact – Trivanta"><meta property="og:description" content="Neem contact op met Trivanta voor software, depannage en onderhoud, of schoonmaak in regio Antwerpen.">
-<meta property="og:image" content="img/og-image.png"><meta property="og:locale" content="nl_BE">
+<meta property="og:image" content="https://trivanta.be/img/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://trivanta.be/contact/"><meta property="og:site_name" content="Trivanta"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://trivanta.be/img/og-image.png"><meta property="og:locale" content="nl_BE">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preload" href="../fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -63,7 +63,7 @@
 <div class="pcard"><b>3</b><h3>Offerte op maat</h3><p>Een duidelijk voorstel, zonder kleine lettertjes of verborgen kosten.</p></div>
 </div></div></section>
 <script>{
-const KEY='',MAIL='info@trivanta.be';
+const ENDPOINT='https://trivanta-autoreply.yalara.workers.dev/contact',MAIL='info@trivanta.be';
 const f=document.getElementById('f'),e=document.getElementById('err'),ok=document.getElementById('ok'),btn=f.querySelector('button[type=submit]');
 const v=id=>document.getElementById(id).value.trim();
 function viaMail(){const body='Naam: '+v('naam')+'\nBedrijf: '+v('bedrijf')+'\nE-mail: '+v('email')+'\nTelefoon: '+v('tel')+'\n\n'+v('bericht');location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(v('onderwerp')+' - via website')+'&body='+encodeURIComponent(body);ok.innerHTML='Uw mailprogramma opent met uw bericht. Klik daar op verzenden. Lukt dat niet? Mail ons op <a href="mailto:'+MAIL+'">'+MAIL+'</a>.';ok.style.display='block'}
@@ -71,12 +71,12 @@ f.addEventListener('submit',async ev=>{ev.preventDefault();ok.style.display='non
 for(const id of ['naam','email','bericht']){if(!v(id)){e.textContent='Vul alle verplichte velden (*) in.';document.getElementById(id).focus();return}}
 if(!/^\S+@\S+\.\S+$/.test(v('email'))){e.textContent='Controleer uw e-mailadres.';document.getElementById('email').focus();return}
 if(!document.getElementById('akkoord').checked){e.textContent='Ga akkoord met het privacybeleid om te versturen.';return}
-e.textContent='';if(!KEY){viaMail();return}
+e.textContent='';
 const label=btn.innerHTML;btn.disabled=true;btn.textContent='Bezig met versturen…';
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:KEY,subject:'Website: '+v('onderwerp')+' – '+v('naam'),from_name:'Website Trivanta',replyto:v('email'),naam:v('naam'),bedrijf:v('bedrijf'),email:v('email'),telefoon:v('tel'),onderwerp:v('onderwerp'),bericht:v('bericht'),botcheck:document.getElementById('botcheck').checked})});
-const j=await r.json();if(!r.ok||!j.success)throw new Error(j.message||'fout');
+try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({naam:v('naam'),bedrijf:v('bedrijf'),email:v('email'),telefoon:v('tel'),onderwerp:v('onderwerp'),bericht:v('bericht'),website:document.getElementById('botcheck').checked?'x':''})});
+const j=await r.json().catch(()=>({}));if(!r.ok||!j.ok)throw new Error(j.fout||'fout');
 f.reset();ok.textContent='Bedankt! Uw bericht is verzonden. We nemen zo snel mogelijk contact met u op.';ok.style.display='block';
-}catch(err){e.textContent='Versturen is niet gelukt. Probeer opnieuw, mail ons op '+MAIL+' of bel +32 498 73 41 13.'}
+}catch(err){e.innerHTML='Versturen is niet gelukt. Probeer opnieuw, <a href="#" id="vm">verstuur via uw mailprogramma</a> of bel +32 498 73 41 13.';const vm=document.getElementById('vm');if(vm)vm.onclick=x=>{x.preventDefault();viaMail()}}
 finally{btn.disabled=false;btn.innerHTML=label}
 });
 }</script>
